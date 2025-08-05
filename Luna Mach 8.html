@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Luna Weather</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial scale=1.0">
+  <link rel="stylesheet" href="luna8.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+   <div class="container">
+   	<div class="search-container">
+   		<input type="text" id="location-input" placeholder="Enter city name..." class="neon-input">
+   		<button id="search-btn" class="neon-btn"><i class="fas fa-search"></i></button>
+   	</div>
+   	<div class="weather-card">
+   	  <div class="temperature">
+   	    <span id="temp" class="neon-text">24</span>
+   	    <span class="neon-text-secondary">C</span>
+   	  </div>
+   	  <div class="weather-icon">
+   	   <i id="weather-icon" class="fas fa-sun neon-icon"></i>
+   	   <p id="weather-desc" class="neon-text-xecondary">Sunny</p>
+   	  </div>
+   	</div>
+
+   	<div class="weather-details">
+   		<div class="detail">
+   			<i class="fas fa-tint neon-icon-secondary"></i>
+   			<p><span id="humidity">65</span>%</p>
+   		</div>
+   		<div class="detail">
+   		  <i class="fas fa-wind neon-icon-secondary"></i>
+   		  <p><span id="wind">12</span>km/h</p>
+          </div>   
+   		  <div class="detail">
+   		    <i class="fas fa-compress-arrows-alt neon-icon-secondary"></i>
+   		    <p><span id="pressure">1012</span>hPa</p>
+   		   </div>
+   		 </div>
+   	</div>
+   	
+   	<div class="forecast container">
+   	  <div class="forecast card">
+   	     <p class="neon-text-secondary">Tue</p>
+   	     <i class="fas fa-cloud-sun neon-icon-secondary"></i>
+   	     <p class="neon-text-secondary">22</p>
+   	   </div>
+   	   <div class="forecast-card">
+   	     <p class="neon-text-secondary">Wed</p>
+   	     <i class="fas fa-cloud-rain neon-icon-secondary"></i>
+   	     <p class="neon-text-secondary">19</p>
+   	    </div>
+   	    <div class="forecast-card">
+   	      <p class="neon-text-secondary">Thu</p>
+   	      <i class="fas fa-sun neon-icon-secondary"></i>
+   	      <p class="neon-text-secondary">225</p>
+   	    </div>
+   	    <div class="forecast-card">
+   	       <p class="neon-text-secondary">Fri</p>
+   	       <i class="fas fa-cloud neon-icon-secondary"></i>
+   	       <p class="neon-text-secondary"></p>
+   	    </div>
+   	  </div>
+    </div>          	    	
+
+
+  <script src="luna8.js"></script>
+<body>
+</body>
+</html>
